@@ -1,15 +1,16 @@
 # <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Abel&size=25&pause=1000&color=9745F5&width=500&lines=Hello%2C+this+is+Dan%C6%8E%2C+Welcome+to+my+Github+page;Have+a+wonderful+day+%3A)" alt="Typing SVG" /></a>
 
-# Tech Stack:
+# Tech Stack
+
 **Languages:**
 
 [![My Skills](https://skillicons.dev/icons?i=ts,js,java,py&perline=8)](https://skillicons.dev)
 
-**Backend:**  
+**Backend:**
 
 [![My Skills](https://skillicons.dev/icons?i=spring,prisma,sequelize,selenium,hibernate,postgres,mysql,mongodb,redis,supabase,deno,nodejs&perline=8)](https://skillicons.dev)
 
-**Frontend:** 
+**Frontend:**
 
 [![My Skills](https://skillicons.dev/icons?i=svelte,react&perline=8)](https://skillicons.dev)
 
@@ -19,8 +20,8 @@
 
 # GitHub Stats
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DanE4&layout=compact&theme=midnight-purple&hide_border=false&exclude_repo=github-readme-stats,ezd,Pys,BKW,eth-qhack26-prep,ETHZ-QHACK-2026-IQM,ETHZ-QHACK26,JunctionHackathon,Junction-QHack-IQM-2026,diamond-nv-sensing)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=DanE4&layout=compact&theme=midnight-purple&hide_border=false&exclude_repo=github-readme-stats,ezd,Pys,BKW,eth-qhack26-prep,ETHZ-QHACK-2026-IQM,ETHZ-QHACK26,JunctionHackathon,Junction-QHack-IQM-2026,diamond-nv-sensing)
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=DanE4&theme=midnight-purple&hide_border=false)](https://git.io/streak-stats)
 
-![Visitors](https://visit-count.vercel.app/api/count?id=DanE4)
+![Profile Views](https://komarev.com/ghpvc/?username=DanE4&color=9745F5&style=flat)
