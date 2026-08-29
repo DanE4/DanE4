@@ -17,10 +17,11 @@
 
 [![My Skills](https://skillicons.dev/icons?i=docker,kubernetes,grafana,heroku&perline=8)](https://skillicons.dev)
 
-# GitHub Stats:
-![Top Langs](https://github-readme-stats-nine-delta-67.vercel.app/api/top-langs/?username=dane4&layout=compact&theme=midnight-purple&hide_border=false&exclude_repo=github-readme-stats,ezd,Pys,BKW,eth-qhack26-prep,ETHZ-QHACK-2026-IQM,ETHZ-QHACK26,JunctionHackathon,Junction-QHack-IQM-2026,diamond-nv-sensing)
+# GitHub Stats
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=dane4&theme=midnight-purple&hide_border=false)<br/>
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DanE4&layout=compact&theme=midnight-purple&hide_border=false&exclude_repo=github-readme-stats,ezd,Pys,BKW,eth-qhack26-prep,ETHZ-QHACK-2026-IQM,ETHZ-QHACK26,JunctionHackathon,Junction-QHack-IQM-2026,diamond-nv-sensing)
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=DanE4&theme=midnight-purple&hide_border=false)](https://git.io/streak-stats)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=dane4&icon=5&color=12)](https://visitcount.itsvg.in)
+![Visitors](https://visit-count.vercel.app/api/count?id=DanE4)
