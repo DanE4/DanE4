@@ -24,7 +24,7 @@
 
 # GitHub Stats
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=DanE4&layout=compact&theme=midnight-purple&hide_border=false&hide=Jupyter%20Notebook&exclude_repo=github-readme-stats,ezd,Pys,BKW,eth-qhack26-prep,ETHZ-QHACK-2026-IQM,ETHZ-QHACK26,JunctionHackathon,Junction-QHack-IQM-2026,diamond-nv-sensing)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=DanE4&layout=compact&theme=midnight-purple&hide_border=false&hide=Jupyter%20Notebook)
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=DanE4&theme=midnight-purple&hide_border=false)](https://git.io/streak-stats)
 
