@@ -4,19 +4,23 @@
 
 **Languages:**
 
-[![My Skills](https://skillicons.dev/icons?i=ts,js,java,py&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,js,java,py,bash&perline=8)](https://skillicons.dev)
 
 **Backend:**
 
-[![My Skills](https://skillicons.dev/icons?i=spring,prisma,sequelize,selenium,hibernate,postgres,mysql,mongodb,redis,supabase,deno,nodejs&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=nodejs,spring,fastapi,postgres,redis,mongodb,mysql,prisma,sequelize,hibernate,kafka&perline=8)](https://skillicons.dev)
 
 **Frontend:**
 
-[![My Skills](https://skillicons.dev/icons?i=svelte,react&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=svelte,react,vite&perline=8)](https://skillicons.dev)
 
-**DevOps:**
+**DevOps / Infrastructure:**
 
-[![My Skills](https://skillicons.dev/icons?i=docker,kubernetes,grafana,heroku&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,githubactions,grafana,prometheus,linux,git&perline=8)](https://skillicons.dev)
+
+**Scientific / Computing:**
+
+[![My Skills](https://skillicons.dev/icons?i=latex,matlab,pytorch,sklearn&perline=8)](https://skillicons.dev)
 
 # GitHub Stats
 
