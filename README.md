@@ -23,5 +23,4 @@
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=DanE4&theme=midnight-purple&hide_border=false)](https://git.io/streak-stats)
 
----
 ![Visitors](https://visit-count.vercel.app/api/count?id=DanE4)
