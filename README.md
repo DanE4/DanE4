@@ -5,10 +5,10 @@
 # Tech Stack
 
 **Languages, frontend and ML**<br>
-[![Languages, frontend and ML](https://skillicons.dev/icons?i=ts,js,java,py,bash,svelte,react,vite,pytorch,sklearn,latex,matlab&perline=12)](https://skillicons.dev)
+[![Languages, frontend and ML](https://skillicons.dev/icons?i=ts,js,java,py,bash,svelte,react,vite,pytorch,sklearn&perline=12)](https://skillicons.dev)
 
 **Backend and data**<br>
-[![Backend and data](https://skillicons.dev/icons?i=nodejs,spring,fastapi,postgres,redis,mongodb,mysql,prisma,sequelize,hibernate,kafka&perline=12)](https://skillicons.dev)
+[![Backend and data](https://skillicons.dev/icons?i=nodejs,spring,fastapi,postgres,redis,mongodb,mysql,prisma,kafka&perline=12)](https://skillicons.dev)
 
 **Infrastructure**<br>
 [![Infrastructure](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,githubactions,grafana,prometheus,linux,git&perline=12)](https://skillicons.dev)
