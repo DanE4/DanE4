@@ -8,20 +8,39 @@ on:
   push:
     paths: [.github/workflows/koi.yml]
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency: koi
 
 jobs:
-  koi:
+  # Third-party code runs here, with a read-only token.
+  draw:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: yalongwastaken/git-koi@7305e9b1fadee6f43d3b4fa543a25d4cde79856e # v1
         with:
           body: white
           output-dir: koi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: koi
+          path: koi/koi.gif
+          retention-days: 1
+
+  # Only GitHub's own actions and git run here, with write access.
+  commit:
+    needs: draw
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: koi
+          path: koi
       - name: Commit the koi if it changed
         shell: bash
         run: |
