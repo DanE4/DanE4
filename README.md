@@ -28,7 +28,7 @@
 
 # GitHub Stats
 
-![Top Langs](https://github-stats-extended-frontend-rouge.vercel.app/api/top-langs/?username=DanE4&layout=compact&theme=midnight-purple&hide_border=false&hide=Jupyter%20Notebook,HTML,CSS,SCSS,XSLT,Dockerfile,Makefile,Procfile,Blade&langs_count=8&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR)
+![Top Langs](https://github-stats-extended-frontend-rouge.vercel.app/api/top-langs/?username=DanE4&layout=compact&theme=midnight-purple&hide_border=false&hide=Jupyter%20Notebook,HTML,CSS,SCSS,XSLT,Dockerfile,Makefile,Procfile,Blade,OpenQASM&langs_count=8&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR)
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=DanE4&theme=midnight-purple&hide_border=false&v=2)](https://git.io/streak-stats)
 
