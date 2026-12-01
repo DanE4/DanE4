@@ -1,5 +1,9 @@
 # <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Abel&size=25&pause=1000&color=9745F5&width=500&lines=Hello%2C+this+is+Dan%C6%8E%2C+Welcome+to+my+Github+page;Have+a+wonderful+day+%3A)" alt="Typing SVG" /></a>
 
+<p align="center">
+  <img src="koi/koi.gif" width="256" alt="My koi, redrawn every night from my GitHub activity" />
+</p>
+
 # Tech Stack
 
 **Languages:**
