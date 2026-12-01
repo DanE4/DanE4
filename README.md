@@ -28,8 +28,9 @@
 
 # GitHub Stats
 
-![Top Langs](https://github-stats-extended-frontend-rouge.vercel.app/api/top-langs/?username=DanE4&layout=donut&theme=midnight-purple&hide_border=false&hide=Jupyter%20Notebook,HTML,CSS,SCSS,XSLT,Dockerfile,Makefile,Procfile,Blade,OpenQASM&langs_count=5&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=DanE4&theme=midnight-purple&hide_border=false&v=2)](https://git.io/streak-stats)
+<p>
+  <img height="190" src="https://github-stats-extended-frontend-rouge.vercel.app/api/top-langs/?username=DanE4&amp;layout=donut&amp;theme=midnight-purple&amp;hide_border=false&amp;hide=Jupyter%20Notebook,HTML,CSS,SCSS,XSLT,Dockerfile,Makefile,Procfile,Blade,OpenQASM&amp;langs_count=5&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" alt="Top languages" />
+  <a href="https://git.io/streak-stats"><img height="190" src="https://streak-stats.demolab.com/?user=DanE4&amp;theme=midnight-purple&amp;hide_border=false&amp;v=2" alt="GitHub streak" /></a>
+</p>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=DanE4&color=9745F5&style=flat)
